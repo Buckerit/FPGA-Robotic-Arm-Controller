@@ -1,0 +1,23 @@
+
+State Machine - |LogicalStep_Lab4_top|SM2:U5|current_state
+Name current_state.ONRELEASE current_state.ONWAIT current_state.OFFRELEASE current_state.OFFWAIT 
+current_state.OFFWAIT 0 0 0 0 
+current_state.OFFRELEASE 0 0 1 1 
+current_state.ONWAIT 0 1 0 1 
+current_state.ONRELEASE 1 0 0 1 
+
+State Machine - |LogicalStep_Lab4_top|SM1:U4|current_state
+Name current_state.RETRACTING current_state.EXTENDEDRELEASE current_state.EXTENDEDWAIT current_state.EXTENDING current_state.RELEASE current_state.WAIT 
+current_state.WAIT 0 0 0 0 0 0 
+current_state.RELEASE 0 0 0 0 1 1 
+current_state.EXTENDING 0 0 0 1 0 1 
+current_state.EXTENDEDWAIT 0 0 1 0 0 1 
+current_state.EXTENDEDRELEASE 0 1 0 0 0 1 
+current_state.RETRACTING 1 0 0 0 0 1 
+
+State Machine - |LogicalStep_Lab4_top|SM:U3|current_state
+Name current_state.ERROR current_state.MOVE current_state.RELEASE current_state.IDLE 
+current_state.IDLE 0 0 0 0 
+current_state.RELEASE 0 0 1 1 
+current_state.MOVE 0 1 0 1 
+current_state.ERROR 1 0 0 1 
