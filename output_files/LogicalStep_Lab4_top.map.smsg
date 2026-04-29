@@ -1,0 +1,2 @@
+Info (10281): Verilog HDL Declaration information at LogicalStep_Lab4_top.v(44): object "global_clken" differs only in case from object "GLOBAL_CLKEN" in the same scope File: C:/Users/arothe/ECE-124/Lab4/LogicalStep_Lab4_top.v Line: 44
+Warning (10268): Verilog HDL information at clocken_generator.v(26): always construct contains both blocking and non-blocking assignments File: C:/Users/arothe/ECE-124/Lab4/clocken_generator.v Line: 26
